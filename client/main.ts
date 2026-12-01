@@ -160,6 +160,7 @@ import {
   input,
   isIOS,
   isAndroid,
+  isWindows,
   isDesktop,
   isPad,
   isWide,
@@ -2740,7 +2741,8 @@ function markdownField(name: string, title: string, help: string): Widget {
     add(box, divider(0));
     widgetSetHeight(ed.widget, 480);
     add(box, ed.widget);
-    return field(title, tag("MARKDOWN"), box, help.length > 0 ? help : tr("⌘B bold · ⌘I italic · ⌘K link"));
+    const keys = isWindows ? tr("Ctrl+B bold · Ctrl+I italic · Ctrl+K link") : tr("⌘B bold · ⌘I italic · ⌘K link");
+    return field(title, tag("MARKDOWN"), box, help.length > 0 ? help : keys);
   }
 
   const v = edValues[name];

@@ -170,6 +170,7 @@ export const DE: Record<string, string> = {
   "{n} min read": "{n} Min. Lesezeit",
   "Start writing… Markdown works: # heading, **bold**, - list": "Schreib los… Markdown funktioniert: # Überschrift, **fett**, - Liste",
   "⌘B bold · ⌘I italic · ⌘K link": "⌘B fett · ⌘I kursiv · ⌘K Link",
+  "Ctrl+B bold · Ctrl+I italic · Ctrl+K link": "Strg+B fett · Strg+I kursiv · Strg+K Link",
   "Tap to start writing": "Tippen und losschreiben",
   "Edit": "Bearbeiten",
   "Write": "Schreiben",

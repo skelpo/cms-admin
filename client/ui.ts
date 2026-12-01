@@ -59,6 +59,7 @@ import { tr } from "./i18n.js";
 declare const __platform__: number;
 export const isIOS = __platform__ === 1;
 export const isAndroid = __platform__ === 2;
+export const isWindows = __platform__ === 3;
 export const isMobile = isIOS || isAndroid;
 /** macOS/Windows/Linux: pointer, hover states, keyboard, clipboard. */
 export const isDesktop = !isMobile;

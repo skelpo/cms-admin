@@ -1,0 +1,6 @@
+# Windows builds run Perry from this folder (windows/build.sh), so cargo reads
+# this file when Perry builds @skelpo/markdown-editor's native crate. It wins
+# over ../.cargo/config.toml (the macOS worktree path) and points perry-ffi at
+# the Perry checkout the Windows build uses.
+[patch."https://github.com/PerryTS/perry"]
+perry-ffi = { path = "C:/Users/Ralph/projects/perry-win-ui-fixes/crates/perry-ffi" }

@@ -1,0 +1,10 @@
+{
+  "exe": "../dist/windows/build/SkelpoCMS.exe",
+  "exeName": "SkelpoCMS",
+  "displayName": "Skelpo CMS",
+  "description": "Edit and publish your Skelpo CMS website: pages, posts, media and inbox.",
+  "version": "1.0.1.0",
+  "icon": "../assets/icon.png",
+  "languages": ["en-us", "de-de"],
+  "store": {"identityName": "Skelpo.SkelpoCMS", "publisher": "CN=3FD25A2E-9378-46A2-8093-0C62FD267774", "publisherDisplayName": "Skelpo", "storeId": "9N5LPCJL4XSJ"}
+}
